@@ -1,0 +1,72 @@
+.projects{
+    text-align: center;
+    margin: 20px 0;
+}
+.projects h2{
+    margin-bottom: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.projects a{
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 8px 12px;
+    text-decoration: none;
+    background-color: lightgray;
+    color: black;
+    border: 1px solid gray;
+    border-radius: 4px;font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.box{
+    border: 1px rgb(137, 69, 14);
+    padding: 15px;margin: 10px 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+th{
+    padding: 10px;
+    text-align: center;
+}
+th, td {
+    border: 1px solid black;
+}
+tr:nth-child(even) {
+    background-color: lightgray
+}
+tr{
+    background-color: silver;
+}
+
+.about-section{
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+
+ul{
+    padding-left: 20px;;
+}
+li{
+    margin-bottom: 8px;
+}
+
+
+h2{
+    text-align: center;
+}
